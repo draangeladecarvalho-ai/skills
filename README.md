@@ -22,3 +22,4 @@ Installed repository skills:
 - `obsidian-cli` — control a running Obsidian vault from the command line
 - `guizang-product-video-skill` — code-driven product promo and release-video generation
 - `podcast-generation` — generate two-host podcasts from text with TTS and transcripts
+- `ai-video-generation` — route AI video requests to the appropriate RunComfy text-to-video, image-to-video, or extend model
