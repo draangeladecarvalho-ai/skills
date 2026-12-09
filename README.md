@@ -19,3 +19,4 @@ Installed repository skills:
 - `appflowy` — AI collaborative workspace
 - `open-seo` — self-hosted SEO tools and agent workflows
 - `voicestudio` — fully local voice cloning, dubbing, and transcription
+- `obsidian-cli` — control a running Obsidian vault from the command line
