@@ -9,3 +9,4 @@ Installed repository skills:
 - `ecc` — agent-harness optimization, skills, workflows, security, and installation guidance
 - `bonus-aula-claude-code` — WhatsApp triage and financial analysis Claude Code agent examples
 - `lathe` — on-demand hands-on technical tutorial generation and tutorial interaction workflows
+- `openlingo` — open-source AI language-learning platform setup and development
