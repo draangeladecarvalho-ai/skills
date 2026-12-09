@@ -21,3 +21,4 @@ Installed repository skills:
 - `voicestudio` — fully local voice cloning, dubbing, and transcription
 - `obsidian-cli` — control a running Obsidian vault from the command line
 - `guizang-product-video-skill` — code-driven product promo and release-video generation
+- `podcast-generation` — generate two-host podcasts from text with TTS and transcripts
