@@ -4,9 +4,18 @@ Installed repository skills:
 
 - `winrust` — Windows shell replacement and installer guidance
 - `openset-llm` — local CPU LLM inference setup and usage
-- `nuvem-cobaia` — self-hosted photo/video cloud and `.cobaia` compression on Debian/Ubuntu
-- `private-pdf-ai` — offline private PDF search and local Ollama-powered answers
-- `ecc` — agent-harness optimization, skills, workflows, security, and installation guidance
-- `bonus-aula-claude-code` — WhatsApp triage and financial analysis Claude Code agent examples
-- `lathe` — on-demand hands-on technical tutorial generation and tutorial interaction workflows
-- `openlingo` — open-source AI language-learning platform setup and development
+- `nuvem-cobaia` — self-hosted photo/video cloud and `.cobaia` compression
+- `private-pdf-ai` — private offline PDF search with Ollama
+- `ecc` — agent-harness optimization and workflows
+- `bonus-aula-claude-code` — Claude Code WhatsApp and finance agent examples
+- `lathe` — hands-on technical tutorial generation
+- `openlingo` — AI language-learning platform
+- `open-generative-ai` — image/video generative media studio
+- `cap` — open-source screen recording and sharing
+- `chatwoot` — omni-channel customer support platform
+- `cal-diy` — community scheduling platform
+- `openproject` — project and portfolio management
+- `openwhispr` — privacy-first voice transcription and dictation
+- `appflowy` — AI collaborative workspace
+- `open-seo` — self-hosted SEO tools and agent workflows
+- `voicestudio` — fully local voice cloning, dubbing, and transcription
