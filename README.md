@@ -4,3 +4,4 @@ Installed repository skills:
 
 - `winrust` — Windows shell replacement and installer guidance
 - `openset-llm` — local CPU LLM inference setup and usage
+- `nuvem-cobaia` — self-hosted photo/video cloud and `.cobaia` compression on Debian/Ubuntu
