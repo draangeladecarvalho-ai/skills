@@ -25,3 +25,4 @@ Installed repository skills:
 - `ai-video-generation` — route AI video requests to RunComfy text-to-video, image-to-video, or extend models
 - `claude-animation-skills` — code-generated vertical animation styles and explainer templates
 - `find-skills` — discover and verify agent skills, then install them with the Skills CLI
+- `grill-me` — relentless interview to sharpen a plan or design
