@@ -23,4 +23,5 @@ Installed repository skills:
 - `guizang-product-video-skill` — code-driven product promo and release-video generation
 - `podcast-generation` — generate two-host podcasts from text with TTS and transcripts
 - `ai-video-generation` — route AI video requests to RunComfy text-to-video, image-to-video, or extend models
-- `claude-animation-skills` — a collection of code-generated vertical animation styles and explainer templates
+- `claude-animation-skills` — code-generated vertical animation styles and explainer templates
+- `find-skills` — discover and verify agent skills, then install them with the Skills CLI
