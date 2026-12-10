@@ -1,0 +1,5 @@
+interface:
+  display_name: "XLSX"
+  short_description: "Create, edit, and analyze spreadsheets"
+policy:
+  allow_implicit_invocation: false
