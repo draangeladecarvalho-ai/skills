@@ -1,0 +1,5 @@
+interface:
+  display_name: "Web Artifacts Builder"
+  short_description: "Build polished React artifacts"
+policy:
+  allow_implicit_invocation: false
